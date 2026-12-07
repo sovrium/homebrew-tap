@@ -7,28 +7,28 @@
 class Sovrium < Formula
   desc "Configuration-driven web application platform"
   homepage "https://sovrium.com"
-  version "0.48.2"
+  version "0.49.0"
   license "BUSL-1.1"
 
   on_macos do
     on_intel do
-      url "https://github.com/sovrium/sovrium/releases/download/v0.48.2/sovrium-0.48.2-darwin-x64.tar.gz"
-      sha256 "54efb5a1b2dd416c54cd62e4baf6113a4e99e8020a330e3000184c7cbcf8bc4a"
+      url "https://github.com/sovrium/sovrium/releases/download/v0.49.0/sovrium-0.49.0-darwin-x64.tar.gz"
+      sha256 "8a51a696ae3867b26de38b92bfe4f26efe1208824610eabea5fe8f181eebb04b"
     end
     on_arm do
-      url "https://github.com/sovrium/sovrium/releases/download/v0.48.2/sovrium-0.48.2-darwin-arm64.tar.gz"
-      sha256 "5117d277e50aa87057558063fc93f35d0fdd34202204eef890d5b1e1cdb89f25"
+      url "https://github.com/sovrium/sovrium/releases/download/v0.49.0/sovrium-0.49.0-darwin-arm64.tar.gz"
+      sha256 "5cf583a755c637e14cdd9c20b6cd76a996479e5a04aeaaa3c4a2d3531e842dd1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sovrium/sovrium/releases/download/v0.48.2/sovrium-0.48.2-linux-x64.tar.gz"
-      sha256 "ab314d8accf3688db990b5d8ecdae4f6fabc48843557c0588673cee3ec41757e"
+      url "https://github.com/sovrium/sovrium/releases/download/v0.49.0/sovrium-0.49.0-linux-x64.tar.gz"
+      sha256 "ed7e2bdbba16a10597f0c4f68c5c5df9945c80840d08b51e5b56a0adc2de3253"
     end
     on_arm do
-      url "https://github.com/sovrium/sovrium/releases/download/v0.48.2/sovrium-0.48.2-linux-arm64.tar.gz"
-      sha256 "dc871c46d77930e22da6ee74631b114b05d9545788b435cbce82f6c6fae0c914"
+      url "https://github.com/sovrium/sovrium/releases/download/v0.49.0/sovrium-0.49.0-linux-arm64.tar.gz"
+      sha256 "6e8bc5589ff53e004feb8f3c509e3ddffd5c853b29aa0e6f3790feff7a52199e"
     end
   end
 
